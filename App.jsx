@@ -13,14 +13,28 @@ function App() {
         return window.i18next.t(name);
     }
     function download() {
-        html2canvas(document.getElementById("image"), { scale: 2 }).then(
-            canvas => {
+        const el = document.getElementById("image");
+        if (!el || el.innerHTML.trim() === "") {
+            Swal.fire("لسه بدري", "اعمل الكارت الاول وبعدين نزله", "info");
+            return;
+        }
+        el.style.borderRadius = "0px";
+        modernScreenshot
+            .domToPng(el, {
+                scale: 2
+            })
+            .then(dataUrl => {
                 let a = document.createElement("a");
                 a.download = "Logo_Card.png";
-                a.href = canvas.toDataURL("image/png");
+                a.href = dataUrl;
+                document.body.appendChild(a);
                 a.click();
-            }
-        );
+                a.remove();
+            })
+            .catch(err => {
+                console.log(err);
+                Swal.fire("في مشكلة", err.message, "error");
+            });
     }
     function practical() {
         const newLang = lang === "ar" ? "en" : "ar";
@@ -42,8 +56,8 @@ function App() {
         let num1 = Answer.getvalue("number1");
         let location = Answer.getvalue("location");
         /* if (!logo || !shop || !num1 || !location || !logo) {
-            Swal.fire('عنصر فارغ', 'أملي كل العناصر', 'error')
-            return ;
+            Swal.fire("عنصر فارغ", "أملي كل العناصر", "error");
+            return;
         } */
         if (plan2 == "free") {
             let data = {
@@ -145,6 +159,9 @@ function App() {
                     </button>
                 </section>
                 <section id="image"></section>
+                <button onClick={() => download()} id="download_btn">
+                    {i18n("download")}
+                </button>
             </main>
             <footer id="footer">
                 <span>

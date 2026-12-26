@@ -8,7 +8,7 @@ window.i18next.init({
                 info: "ملحوظة",
                 ques_info: "سيتم تحويلك إلي الواتساب ل شراء الخدمة المدفوعة التي سعرها : 100 جنية",
                 ques1: "اسم محلك : ",
-                ques2: "رقم محلك ١ : ",
+                ques2: "رقم محلك : ",
                 ques3: "عنوان محلك : ",
                 ques4: "لوجو محلك : ",
                 answer1: "اختار صورة لوجو المحل",
@@ -18,6 +18,7 @@ window.i18next.init({
                 answer3: "خطة مدفوعة",
                 Description2: "رابـط + بـدون علامـة مائية",
                 make: "أصنع الأن",
+                download: "تنزيل الصورة",
                 footer: "جميع الحقوق محفوظة"
             }
         },
@@ -28,7 +29,7 @@ window.i18next.init({
                 info: "Info",
                 ques_info: "You'll be redirected to WhatsApp to purchase the paid service for 100 EGP",
                 ques1: "Store Name : ",
-                ques2: "Store Number 1 : ",
+                ques2: "Store Number : ",
                 ques3: "Store Location : ",
                 ques4: "Store Logo : ",
                 answer1: "Choose your store logo",
@@ -38,6 +39,7 @@ window.i18next.init({
                 answer3: "Paid plan",
                 Description2: "Link + without watermark",
                 make: "Create Now",
+                download: "Download Image",
                 footer: "All rights reserved"
             }
         }

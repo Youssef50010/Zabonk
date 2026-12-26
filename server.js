@@ -17,8 +17,10 @@ const server = http.createServer((req, res) => {
             res.end(`
                 <img src="${Img}" />
                 <h2 >${body.name}</h2>
-                <p class="p1" >${body.number1}</p>
-                <p class="p2" >${body.location}</p>
+                <section>
+                    <p class="p1" >${body.place}</p>
+                    <p class="p2" >${body.number1}</p>
+                </section>
             `);
         });
         return;

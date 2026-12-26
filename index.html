@@ -32,7 +32,7 @@
                 @apply text-[#FFF] bg-[#333] rounded-full w-[7dvh] h-[7dvh] min-w-[50px] min-h-[50px] border text-2xl md:text-3xl lg:text-4xl;
             }
             #main {
-                @apply w-full h-[70%] flex-1 flex flex-col items-center gap-4 overflow-y-auto;
+                @apply w-full h-[70%] flex-1 flex flex-col items-center gap-4 overflow-y-auto mb-[5%];
             }
             .form {
                 @apply relative w-full h-auto flex flex-col gap-4 justify-center items-center;
@@ -65,13 +65,13 @@
                 @apply bg-[#eee]/20;
             }
             .p1 {
-                @apply absolute bottom-[21%] left-[35%] text-[#fff] font-bold m-0 whitespace-nowrap;
+                @apply text-[#fff] font-bold m-0 whitespace-nowrap;
                 direction: ltr;
-                font-size: 20px;
+                font-size: 8px;
             }
             .p2 {
-                @apply absolute bottom-[21%] left-[61%] w-[22%] text-left text-[#fff] m-0 whitespace-nowrap overflow-hidden;
-                font-size: 18px;
+                @apply text-left text-[#fff] m-0 whitespace-nowrap overflow-hidden;
+                font-size: 8px;
             }
             #footer {
                 @apply bg-[#0F0F0F] w-full h-[10%] min-h-[50px] flex justify-center items-center shrink-0;
@@ -102,23 +102,34 @@
                 animation: glitter 2s 0s ease infinite;
             }
             #image {
-                @apply relative w-[80%] md:w-[60%] lg:w-[45%] aspect-[1.58/1] bg-cover bg-center rounded-[15px] overflow-hidden shrink-0;
+                @apply relative w-[80%] md:w-[60%] lg:w-[45%] aspect-[1.58/1] bg-cover bg-center overflow-hidden shrink-0;
                 background-image: url("./Assets/Img/Card.png");
                 font-family: sans-serif;
+                border-radius: 15px;
             }
             #image img {
                 @apply absolute top-[13%] left-1/2 -translate-x-1/2 w-[26%] h-[38%] object-cover rounded-full;
             }
             #image h2 {
-                @apply absolute top-[52%] left-1/2 -translate-x-1/2 w-[70%] text-center text-[#FFD700] font-black m-0 whitespace-nowrap;
+                @apply absolute top-[47%] left-1/2 -translate-x-1/2 w-[70%] text-center text-[#FFD700] font-black m-0 whitespace-nowrap;
                 font-size: 28px;
+            }
+            #image section {
+                @apply absolute bottom-[15%] mx-[27%] w-[46%] h-[20%] flex justify-around items-center;
+            }
+            #download_btn {
+                @apply border border-[#333] text-[#F0F0F0] rounded-[25px] bg-[#333]/20 px-4 py-2;
+                font-size: 22px;
             }
             @media (min-width: 768px) {
                 .p1 {
-                    font-size: 28px;
+                    font-size: 25px;
                 }
                 .p2 {
-                    font-size: 26px;
+                    font-size: 25px;
+                }
+                #download_btn {
+                    font-size: 32px;
                 }
                 #image h2 {
                     font-size: 38px;
@@ -126,10 +137,13 @@
             }
             @media (min-width: 1024px) {
                 .p1 {
-                    font-size: 34px;
+                    font-size: 32px;
                 }
                 .p2 {
                     font-size: 32px;
+                }
+                #download_btn {
+                    font-size: 40px;
                 }
                 #image h2 {
                     font-size: 46px;
@@ -137,10 +151,13 @@
             }
             @media (min-width: 1440px) {
                 .p1 {
-                    font-size: 40px;
+                    font-size: 38px;
                 }
                 .p2 {
                     font-size: 38px;
+                }
+                #download_btn {
+                    font-size: 46px;
                 }
                 #image h2 {
                     font-size: 54px;
@@ -161,7 +178,7 @@
         <script src="./Assets/Js/Answer.js"></script>
         <script src="./Assets/Js/sweetalert2.all.min.js"></script>
         <script src="./Assets/Js/i18next.min.js"></script>
-        <script src="./Assets/Js/html2canvas.min.js"></script>
+        <script src="./Assets/Js/modernScreenshot.min.js"></script>
         <script src="./Assets/Js/i18n.js"></script>
         <script type="text/babel" src="./App.jsx"></script>
     </body>

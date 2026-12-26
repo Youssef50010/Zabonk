@@ -34,4 +34,7 @@ const server = http.createServer((req, res) => {
 });
 
 const PORT = process.env.PORT || 5000;
-server.listen(PORT, () => console.log("شغال"));
+if (require.main === module) {
+    server.listen(PORT, () => console.log("شغال"));
+}
+module.exports = server;

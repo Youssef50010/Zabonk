@@ -1,7 +1,8 @@
 {
-  "functions": {
-    "server.js": {
-      "includeFiles": "index.html, App.jsx, Assets/**"
+    "$schema": "https://openapi.vercel.sh/vercel.json",
+    "functions": {
+        "server.js": {
+            "includeFiles": "{index.html,App.jsx,Assets/**}"
+        }
     }
-  }
 }

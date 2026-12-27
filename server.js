@@ -2,7 +2,7 @@ const http = require("http");
 const fs = require("fs");
 
 const server = http.createServer((req, res) => {
-    let filename = __dirname + "/";
+    let filename = process.cwd() + "/";
     if (req.url == "/") {
         filename += "index.html";
     } else if (req.url == "/create" && req.method == "POST") {

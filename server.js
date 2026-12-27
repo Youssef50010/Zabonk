@@ -30,8 +30,11 @@ const server = http.createServer((req, res) => {
     try {
         let page = fs.readFileSync(filename);
         res.end(page);
-    } catch {}
+    } catch (e) {
+        res.writeHead(404);
+        res.end("Not Found: " + e);
+    }
 });
 
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+server.listen(PORT, () => console.log(`Server running on port ${PORT}`));

@@ -33,5 +33,5 @@ const server = http.createServer((req, res) => {
     } catch {}
 });
 
-const PORT = process.env.PORT || 5000;
-server.listen(PORT, () => console.log("شغال"));
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
